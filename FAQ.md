@@ -3,9 +3,9 @@ You might have some questions - and we might have the answers. If not, feel free
 ## How does a Monte Carlo Simulation work?
 A forecast using Monte Carlo Simulation will simulate a period using a historical Throughput. You can use it to forecast how many items you can manage to close in a specific amount of time, or how long it will take to get *x* items done.
 
-Be aware that this is not magic, and you assume that "your future looks like your past". Meaning that it highly depends on the input in form of Throughput we feed it with.
+Be aware that this is not magic, and you assume that "your future looks like your past". Meaning that it highly depends on the input in the form of Throughput we feed it with.
 
-An in-depth explanation of how Monte Carlo Simulations work can be found on Medium. TODO
+An in-depth explanation of how Monte Carlo Simulations work can be found on [Medium](https://medium.com/@benjihuser/an-introduction-and-step-by-step-guide-to-monte-carlo-simulations-4706f675a02f?source=friends_link&sk=5e329d6d9725bbcbf03aad2e970cfae7).
 
 ## What is Throughput?
 The only thing we need to run a Monte Carlo Simulation is to have data on the team's Throughput.
