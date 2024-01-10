@@ -7,6 +7,7 @@ https://support.atlassian.com/jira-service-management-cloud/docs/use-advanced-se
 
 3. Once you are happy with the filter, I'd recommend to use a plug-in like Structure by Tempo - Jira Portfolio Management & PPM to have your data displayed
 
+
 4. Within this plug-in, all you have to do is now input your JQL and select the date that represents the time/stages when you and your team consider a ticket to be done (This might differ, as for some it might be the closing date and for others it might be the date a ticket is resolved)
 
 5. Once you have it, you can export the data as a CSV file.
