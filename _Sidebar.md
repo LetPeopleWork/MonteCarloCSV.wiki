@@ -1,4 +1,5 @@
 - [FAQ](https://github.com/huserben/MonteCarloCSV/wiki/FAQ)
+- [Blog Posts](https://github.com/LetPeopleWork/MonteCarloCSV/wiki/Blog-Posts)
 - How Tos
   - [Azure DevOps](https://github.com/huserben/MonteCarloCSV/wiki/Azure-DevOps)
   - [Jira](https://github.com/huserben/MonteCarloCSV/wiki/Jira)
