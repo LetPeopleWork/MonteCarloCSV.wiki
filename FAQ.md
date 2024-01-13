@@ -7,6 +7,8 @@ Be aware that this is not magic, and you assume that "your future looks like you
 
 An in-depth explanation of how Monte Carlo Simulations work can be found on [Medium](https://medium.com/@benjihuser/an-introduction-and-step-by-step-guide-to-monte-carlo-simulations-4706f675a02f?source=friends_link&sk=5e329d6d9725bbcbf03aad2e970cfae7).
 
+More Monte Carlo related posts are linked in [Blog Posts](https://github.com/LetPeopleWork/MonteCarloCSV/wiki/Blog-Posts).
+
 ## What is Throughput?
 The only thing we need to run a Monte Carlo Simulation is to have data on the team's Throughput.
 
